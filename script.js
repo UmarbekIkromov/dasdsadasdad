@@ -3,7 +3,7 @@ let key = ``
 let value = ``
 while (true) {
     let text = prompt(`Komandani kiriting`)
-    if (text === null || text === `stop`) {
+    if (text === `stop`) {
         break
     } else {
         [key, value] = text.split(`,`)
